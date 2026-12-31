@@ -1,0 +1,18 @@
+[
+  {
+    "name": "master",
+    "commit": {
+      "sha": "24211a2d76b414d60682b8d02aecd981a4805ee0",
+      "url": "https://api.github.com/repos/bufanyun/go-hashids/commits/24211a2d76b414d60682b8d02aecd981a4805ee0"
+    },
+    "protected": false
+  },
+  {
+    "name": "v0.3",
+    "commit": {
+      "sha": "6d18444982ffe0231a38bd7b27180c4ce19a4305",
+      "url": "https://api.github.com/repos/bufanyun/go-hashids/commits/6d18444982ffe0231a38bd7b27180c4ce19a4305"
+    },
+    "protected": false
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "v2.0.1",
+    "zipball_url": "https://api.github.com/repos/bufanyun/go-hashids/zipball/refs/tags/v2.0.1",
+    "tarball_url": "https://api.github.com/repos/bufanyun/go-hashids/tarball/refs/tags/v2.0.1",
+    "commit": {
+      "sha": "24211a2d76b414d60682b8d02aecd981a4805ee0",
+      "url": "https://api.github.com/repos/bufanyun/go-hashids/commits/24211a2d76b414d60682b8d02aecd981a4805ee0"
+    },
+    "node_id": "REF_kwDOHgpv9bByZWZzL3RhZ3MvdjIuMC4x"
+  },
+  {
+    "name": "v2.0.0",
+    "zipball_url": "https://api.github.com/repos/bufanyun/go-hashids/zipball/refs/tags/v2.0.0",
+    "tarball_url": "https://api.github.com/repos/bufanyun/go-hashids/tarball/refs/tags/v2.0.0",
+    "commit": {
+      "sha": "ad304c6ede07ca1f915c30a5510c45860aa165a7",
+      "url": "https://api.github.com/repos/bufanyun/go-hashids/commits/ad304c6ede07ca1f915c30a5510c45860aa165a7"
+    },
+    "node_id": "REF_kwDOHgpv9bByZWZzL3RhZ3MvdjIuMC4w"
+  },
+  {
+    "name": "v1.0.0",
+    "zipball_url": "https://api.github.com/repos/bufanyun/go-hashids/zipball/refs/tags/v1.0.0",
+    "tarball_url": "https://api.github.com/repos/bufanyun/go-hashids/tarball/refs/tags/v1.0.0",
+    "commit": {
+      "sha": "d1d57a886aa7e3ef6092b70ceab077e35ee8e0ce",
+      "url": "https://api.github.com/repos/bufanyun/go-hashids/commits/d1d57a886aa7e3ef6092b70ceab077e35ee8e0ce"
+    },
+    "node_id": "REF_kwDOHgpv9bByZWZzL3RhZ3MvdjEuMC4w"
+  }
+]

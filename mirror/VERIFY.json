@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-31T18:14:01.715766+00:00",
+  "git": {
+    "local_count": 5,
+    "remote_count": 5,
+    "mismatches": [],
+    "missing_remote": [],
+    "extra_remote": []
+  },
+  "checksums": {
+    "ok": 4,
+    "failed": [],
+    "missing": []
+  },
+  "release_assets": {
+    "local_count": 5,
+    "remote_count": 5,
+    "size_mismatches": [],
+    "missing_remote": []
+  },
+  "bundle_verify": {
+    "ok": true,
+    "output": "The bundle contains these 5 refs:\n24211a2d76b414d60682b8d02aecd981a4805ee0 refs/heads/master\n6d18444982ffe0231a38bd7b27180c4ce19a4305 refs/heads/v0.3\nd1d57a886aa7e3ef6092b70ceab077e35ee8e0ce refs/tags/v1.0.0\nad304c6ede07ca1f915c30a5510c45860aa165a7 refs/tags/v2.0.0\n24211a2d76b414d60682b8d02aecd981a4805ee0 refs/tags/v2.0.1\nThe bundle records a complete history.\n/home/user/go-hashids-mirror-20270101/archive/repair-20270101-020150/go-hashids-all-refs-repair-20270101-020150.bundle is okay"
+  },
+  "ok": true
+}
